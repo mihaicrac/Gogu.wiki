@@ -8,7 +8,8 @@ Roluri in echipa:
 4. Crac Mihai Ovidiu - Dezvoltare
 5. Lataretu Claudiu - Team lead/manager, Consultant
 
-Imagine arhitecturala: https://drive.google.com/folderview?id=0BwmqcEmLAsApaWJYM0hfS0Yxak0&usp=sharing
+
+https://drive.google.com/folderview?id=0BwmqcEmLAsApaWJYM0hfS0Yxak0&usp=sharing
 
     SDD: TODO
     WBS (opțional);
